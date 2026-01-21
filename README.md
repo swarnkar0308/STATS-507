@@ -1,0 +1,2 @@
+This repository is for the course STATS 507: Data Science and Analytics using Python at the University of Michigan during Winter 2025. STATS 507 is a course that surveys software tools that are currently popular among data scientists primarily utilizing python. The focus is on Python’s scientific computing stack: numpy, scipy, pandas, and scikit-learn. The course also covers git and high level debugging and an introduction to deep learning using PyTorch.
+
